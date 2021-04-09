@@ -13,3 +13,6 @@
   * [Statboard Hits](https://github.com/UT2004-Coding-Projects/3SPNC/commit/6e6d1c69edd229da23631e53456cf9400524b367) - Stat board will now show number of hits next to number of shots fired for each weapon.
   * [Classic Sniper](https://github.com/UT2004-Coding-Projects/3SPNC/tree/3SPNC42102-AddClassicSniper) - Classic Sniper Rifle is now available as a substitute for the LG. This is currently opt-in client-side. In the future, this will be configurable to enable/disable globally server-side.
   * [Misc. Cleanup Items](https://github.com/UT2004-Coding-Projects/3SPNC/commits?author=hvownij) - Various awards and text notifications have been removed to reduce noise.
+
+# How-to
+## Maintain colored names across all versions of 3SPN or UTComp
