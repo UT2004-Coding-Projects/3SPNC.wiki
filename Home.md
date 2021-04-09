@@ -22,4 +22,4 @@
   2) Hit ctrl-f and paste in `ColoredName=`
   3) Click `Find All in Current Document`
   4) Copy all lines that start with `ColoredName=` and that are not located under the latest 3SPN version node, currently `[3SPNRU-B2-3.Misc_Player]`
-  5) Past all `ColoredName=` lines at the bottom of the latest 3SPN version node node, currently `[3SPNRU-B2-3.Misc_Player]`
+  5) Paste all `ColoredName=` lines at the bottom of the latest 3SPN version node node, currently `[3SPNRU-B2-3.Misc_Player]`
