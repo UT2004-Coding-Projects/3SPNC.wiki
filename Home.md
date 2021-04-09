@@ -16,3 +16,10 @@
 
 # How-to
 ## Maintain colored names across all versions of 3SPN or UTComp
+* 3SPN only saves the active name server-side. All other names are stored client-side in the User.ini file.
+* If you would like to resurrect old names from years past or just copy names forward from previous versions of TAM, follow the steps below.
+  1) Navigate to `{installDir}\Unreal Tournament 2004\System\User.ini` and open in Notepad++
+  2) Hit ctrl-f and paste in `ColoredName=`
+  3) Click `Find All in Current Document`
+  4) Copy all lines that start with `ColoredName=` and that are not located under the `[3SPNRU-B2-3.Misc_Player]` node
+  5) Past all `ColoredName=` lines at the bottom of the `[3SPNRU-B2-3.Misc_Player]` node
