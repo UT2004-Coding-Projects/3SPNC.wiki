@@ -39,7 +39,7 @@ Admin Panel or Admin X
 * ???
 
 # Prizes
-* Exclusive Discord role
+* Exclusive Discord role(s)
   - Content Creator
   - Logo Contest 2021 Winner
   - Some cool role name someone thinks up
