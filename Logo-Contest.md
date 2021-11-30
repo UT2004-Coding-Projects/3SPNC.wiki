@@ -45,3 +45,6 @@ Admin Panel or Admin X
   - Some cool role name someone thinks up
 * Something for each creator that made it to the final 3 submissions
 * $xx.yy - somewhere in the $20 range. If more people interested in contributing, we can pool resources.
+
+# More Ideas
+* Simultaneous banner contest. Creators can submit content for both and we'll run both contests at once. Prizes for both.
