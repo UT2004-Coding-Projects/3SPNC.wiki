@@ -29,7 +29,7 @@ Admin Panel or Admin X
 - Bonus: Clearly demonstrate your personal love for Unreal (explanation required)
 
 # Rules
-* No more than 3 submissions.
+* No more than 3 submissions per creator.
 * No NSFW content
 * Genuine submissions only. Creators are allowed to make submissions for fun but only genuine submissions will be considered.
   - Admin note: This is to prevent troll submissions and people voting for them because they think it's funny
