@@ -25,6 +25,7 @@ Admin Panel or Admin X
 # Content Requirements
 - Must be Unreal themed (Unreal or just Unreal Tournament 2004?)
 - Must meet discord size requirements (will look these up if accepted)
+- Must be clearly visible / able to tell what it is from logo size
 - Must be of `.xyz` file type (will decide with content experts ahead of time)
 - Bonus: Clearly demonstrate your personal love for Unreal (explanation required)
 
